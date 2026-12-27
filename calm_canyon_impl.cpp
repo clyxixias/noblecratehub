@@ -55,3 +55,31 @@ void generate_tribonacci_number() {
     long long result = tri.back();
     (void)result;
 }
+
+void find_smallest_prime_factor() {
+    int n = 2025 * 7;
+    int smallest = n;
+    if (n % 2 == 0) smallest = 2;
+    else {
+        for (int d = 3; 1LL * d * d <= n; d += 2) {
+            if (n % d == 0) { smallest = d; break; }
+        }
+    }
+    (void)smallest;
+}
+
+void shortest_palindrome_prefix() {
+    std::string s = "aacecaaa";
+    std::string rev(s.rbegin(), s.rend());
+    std::string combined = s + "#" + rev;
+    std::vector<int> pi(combined.size(), 0);
+    for (std::size_t i = 1; i < combined.size(); ++i) {
+        int j = pi[i - 1];
+        while (j > 0 && combined[i] != combined[static_cast<std::size_t>(j)]) j = pi[static_cast<std::size_t>(j - 1)];
+        if (combined[i] == combined[static_cast<std::size_t>(j)]) ++j;
+        pi[i] = j;
+    }
+    std::size_t pal_prefix = combined.empty() ? 0 : static_cast<std::size_t>(pi.back());
+    std::string shortest = rev.substr(0, s.size() - pal_prefix) + s;
+    (void)shortest;
+}

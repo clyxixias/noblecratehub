@@ -8,5 +8,7 @@ void compute_discrete_log_small();
 void integer_to_binary_string();
 void longest_palindromic_subsequence_dp();
 void generate_tribonacci_number();
+void find_smallest_prime_factor();
+void shortest_palindrome_prefix();
 
 #endif

@@ -11,6 +11,8 @@ int main() {
     integer_to_binary_string();
     longest_palindromic_subsequence_dp();
     generate_tribonacci_number();
+    find_smallest_prime_factor();
+    shortest_palindrome_prefix();
     eager_summit();
     brisk_prism();
     placid_delta();
