@@ -1,0 +1,19 @@
+#include "calm_canyon.h"
+
+extern "C" int amber_compass();
+extern "C" void eager_summit();
+extern "C" void brisk_prism();
+extern "C" void placid_delta();
+extern "C" void serene_prism();
+
+int main() {
+    compute_discrete_log_small();
+    integer_to_binary_string();
+    longest_palindromic_subsequence_dp();
+    generate_tribonacci_number();
+    eager_summit();
+    brisk_prism();
+    placid_delta();
+    serene_prism();
+    return amber_compass();
+}

@@ -1,0 +1,57 @@
+#include "calm_canyon.h"
+
+void compute_discrete_log_small() {
+    long long g = 5, target = 22, p = 23;
+    long long value = 1;
+    int logarithm = -1;
+    for (int k = 0; k < p - 1; ++k) {
+        if (value == target % p) { logarithm = k; break; }
+        value = value * g % p;
+    }
+    (void)logarithm;
+}
+
+void integer_to_binary_string() {
+    unsigned int number = 2026;
+    std::string binary;
+    unsigned int v = number;
+    do {
+        binary.insert(binary.begin(), (v & 1u) ? '1' : '0');
+        v >>= 1;
+    } while (v != 0 && binary.size() < 32);
+    while (binary.size() % 4 != 0) binary.insert(binary.begin(), '0');
+    std::string grouped;
+    for (std::size_t i = 0; i < binary.size(); ++i) {
+        if (i > 0 && i % 4 == 0) grouped.push_back('_');
+        grouped.push_back(binary[i]);
+    }
+    (void)grouped;
+}
+
+void longest_palindromic_subsequence_dp() {
+    std::string s = "bbbab";
+    const std::size_t n = s.size();
+    std::vector<std::vector<int>> dp(n, std::vector<int>(n, 0));
+    for (std::size_t i = 0; i < n; ++i) dp[i][i] = 1;
+    for (std::size_t len = 2; len <= n; ++len) {
+        for (std::size_t i = 0; i + len <= n; ++i) {
+            std::size_t j = i + len - 1;
+            if (s[i] == s[j]) dp[i][j] = (len == 2 ? 0 : dp[i + 1][j - 1]) + 2;
+            else dp[i][j] = dp[i + 1][j] > dp[i][j - 1] ? dp[i + 1][j] : dp[i][j - 1];
+        }
+    }
+    int lps = dp[0][n - 1];
+    (void)lps;
+}
+
+void generate_tribonacci_number() {
+    int n = 25;
+    std::vector<long long> tri(static_cast<std::size_t>(n) + 1, 0);
+    tri[1] = 1;
+    tri[2] = 1;
+    for (int i = 3; i <= n; ++i) {
+        tri[static_cast<std::size_t>(i)] = tri[static_cast<std::size_t>(i - 1)] + tri[static_cast<std::size_t>(i - 2)] + tri[static_cast<std::size_t>(i - 3)];
+    }
+    long long result = tri.back();
+    (void)result;
+}
