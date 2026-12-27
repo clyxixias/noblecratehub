@@ -83,3 +83,24 @@ void shortest_palindrome_prefix() {
     std::string shortest = rev.substr(0, s.size() - pal_prefix) + s;
     (void)shortest;
 }
+
+void partition_by_pivot() {
+    std::vector<int> nums = {9, 3, 7, 1, 8, 2, 5, 6, 4};
+    int pivot = 5;
+    std::size_t boundary = 0;
+    for (std::size_t i = 0; i < nums.size(); ++i) {
+        if (nums[i] < pivot) {
+            int t = nums[i]; nums[i] = nums[boundary]; nums[boundary] = t;
+            ++boundary;
+        }
+    }
+    std::size_t smaller = boundary;
+    (void)smaller;
+}
+
+void binomial_small() {
+    int n = 6, k = 2;
+    int result = 1;
+    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
+    (void)result;
+}

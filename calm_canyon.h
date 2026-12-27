@@ -10,5 +10,7 @@ void longest_palindromic_subsequence_dp();
 void generate_tribonacci_number();
 void find_smallest_prime_factor();
 void shortest_palindrome_prefix();
+void partition_by_pivot();
+void binomial_small();
 
 #endif

@@ -13,6 +13,8 @@ int main() {
     generate_tribonacci_number();
     find_smallest_prime_factor();
     shortest_palindrome_prefix();
+    partition_by_pivot();
+    binomial_small();
     eager_summit();
     brisk_prism();
     placid_delta();
