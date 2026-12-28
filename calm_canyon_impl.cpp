@@ -1,16 +1,5 @@
 #include "calm_canyon.h"
 
-void compute_discrete_log_small() {
-    long long g = 5, target = 22, p = 23;
-    long long value = 1;
-    int logarithm = -1;
-    for (int k = 0; k < p - 1; ++k) {
-        if (value == target % p) { logarithm = k; break; }
-        value = value * g % p;
-    }
-    (void)logarithm;
-}
-
 void integer_to_binary_string() {
     unsigned int number = 2026;
     std::string binary;

@@ -7,7 +7,6 @@ extern "C" void placid_delta();
 extern "C" void serene_prism();
 
 int main() {
-    compute_discrete_log_small();
     integer_to_binary_string();
     longest_palindromic_subsequence_dp();
     generate_tribonacci_number();
