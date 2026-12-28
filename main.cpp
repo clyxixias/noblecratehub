@@ -14,6 +14,8 @@ int main() {
     shortest_palindrome_prefix();
     partition_by_pivot();
     binomial_small();
+    compute_discrete_log_small();
+    sum_alternating_harmonic();
     eager_summit();
     brisk_prism();
     placid_delta();

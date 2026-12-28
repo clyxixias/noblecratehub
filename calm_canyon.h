@@ -11,5 +11,7 @@ void find_smallest_prime_factor();
 void shortest_palindrome_prefix();
 void partition_by_pivot();
 void binomial_small();
+void compute_discrete_log_small();
+void sum_alternating_harmonic();
 
 #endif

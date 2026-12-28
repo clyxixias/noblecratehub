@@ -93,3 +93,22 @@ void binomial_small() {
     for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
     (void)result;
 }
+
+void compute_discrete_log_small() {
+    long long g = 5, target = 22, p = 23;
+    long long value = 1;
+    int logarithm = -1;
+    for (int k = 0; k < p - 1; ++k) {
+        if (value == target % p) { logarithm = k; break; }
+        value = value * g % p;
+    }
+    (void)logarithm;
+}
+
+void sum_alternating_harmonic() {
+    double ln2 = 0.0;
+    for (int k = 1; k <= 10000; ++k) {
+        ln2 += ((k % 2 == 1) ? 1.0 : -1.0) / k;
+    }
+    (void)ln2;
+}
