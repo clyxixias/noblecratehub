@@ -15,5 +15,7 @@ void compute_discrete_log_small();
 void sum_alternating_harmonic();
 void find_maximal_square_area();
 void compute_pearson_correlation();
+void count_knight_attacked_squares();
+void absolute_diff();
 
 #endif

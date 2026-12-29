@@ -148,3 +148,28 @@ void compute_pearson_correlation() {
     double r = denom > 0.0 ? sxy / denom : 0.0;
     (void)r;
 }
+
+void count_knight_attacked_squares() {
+    const int size = 8;
+    int kr = 3, kc = 4;
+    int attacked = 0;
+    const int dr[8] = {1, 1, -1, -1, 2, 2, -2, -2};
+    const int dc[8] = {2, -2, 2, -2, 1, -1, 1, -1};
+    for (int k = 0; k < 8; ++k) {
+        int nr = kr + dr[k], nc = kc + dc[k];
+        if (nr >= 0 && nc >= 0 && nr < size && nc < size) attacked++;
+    }
+    int corner_attacks = 0;
+    for (int k = 0; k < 8; ++k) {
+        int nr = dr[k], nc = dc[k];
+        if (nr >= 0 && nc >= 0 && nr < size && nc < size) corner_attacks++;
+    }
+    int result = attacked * 10 + corner_attacks;
+    (void)result;
+}
+
+void absolute_diff() {
+    int a = 41, b = 90;
+    int diff = (a > b) ? (a - b) : (b - a);
+    (void)diff;
+}

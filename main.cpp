@@ -18,6 +18,8 @@ int main() {
     sum_alternating_harmonic();
     find_maximal_square_area();
     compute_pearson_correlation();
+    count_knight_attacked_squares();
+    absolute_diff();
     eager_summit();
     brisk_prism();
     placid_delta();
