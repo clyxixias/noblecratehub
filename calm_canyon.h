@@ -13,5 +13,7 @@ void partition_by_pivot();
 void binomial_small();
 void compute_discrete_log_small();
 void sum_alternating_harmonic();
+void find_maximal_square_area();
+void compute_pearson_correlation();
 
 #endif

@@ -112,3 +112,39 @@ void sum_alternating_harmonic() {
     }
     (void)ln2;
 }
+
+void find_maximal_square_area() {
+    std::vector<std::string> matrix = {"10100", "10111", "11111", "10010"};
+    int rows = 4, cols = 5;
+    std::vector<std::vector<int>> side(rows + 1, std::vector<int>(cols + 1, 0));
+    int largest_side = 0;
+    for (int r = 1; r <= rows; ++r)
+        for (int c = 1; c <= cols; ++c) {
+            if (matrix[r - 1][c - 1] != '1') continue;
+            int m = side[r - 1][c] < side[r][c - 1] ? side[r - 1][c] : side[r][c - 1];
+            m = m < side[r - 1][c - 1] ? m : side[r - 1][c - 1];
+            side[r][c] = m + 1;
+            if (side[r][c] > largest_side) largest_side = side[r][c];
+        }
+    int result = largest_side * largest_side;
+    (void)result;
+}
+
+void compute_pearson_correlation() {
+    std::vector<double> x = {1, 2, 3, 4, 5, 6, 7};
+    std::vector<double> y = {2.1, 3.9, 6.2, 7.8, 10.1, 12.3, 13.8};
+    double mx = 0.0, my = 0.0;
+    for (std::size_t i = 0; i < x.size(); ++i) { mx += x[i]; my += y[i]; }
+    mx /= static_cast<double>(x.size());
+    my /= static_cast<double>(y.size());
+    double sxy = 0.0, sxx = 0.0, syy = 0.0;
+    for (std::size_t i = 0; i < x.size(); ++i) {
+        sxy += (x[i] - mx) * (y[i] - my);
+        sxx += (x[i] - mx) * (x[i] - mx);
+        syy += (y[i] - my) * (y[i] - my);
+    }
+    double denom = sxx * syy;
+    for (int i = 0; i < 30 && denom > 0.0; ++i) denom = 0.5 * (denom + sxx * syy / denom);
+    double r = denom > 0.0 ? sxy / denom : 0.0;
+    (void)r;
+}

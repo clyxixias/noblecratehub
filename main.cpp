@@ -16,6 +16,8 @@ int main() {
     binomial_small();
     compute_discrete_log_small();
     sum_alternating_harmonic();
+    find_maximal_square_area();
+    compute_pearson_correlation();
     eager_summit();
     brisk_prism();
     placid_delta();
