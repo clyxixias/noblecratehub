@@ -203,3 +203,34 @@ void replace_substring_all_occurrences() {
     (void)replacements;
     (void)result;
 }
+
+void classify_deficient_number() {
+    int candidates[5] = {3, 10, 21, 12, 64};
+    int deficient = 0;
+    for (int n : candidates) {
+        int s = 0;
+        for (int d = 1; d <= n / 2; ++d) s += (n % d == 0) ? d : 0;
+        if (s < n) ++deficient;
+    }
+    (void)deficient;
+}
+
+void longest_common_substring_dp() {
+    std::string a = "abcdefxyz", b = "zabcxdefy";
+    std::vector<int> prev(b.size() + 1, 0), cur(b.size() + 1, 0);
+    int best = 0;
+    std::size_t end_pos = 0;
+    for (std::size_t i = 1; i <= a.size(); ++i) {
+        for (std::size_t j = 1; j <= b.size(); ++j) {
+            if (a[i - 1] == b[j - 1]) {
+                cur[j] = prev[j - 1] + 1;
+                if (cur[j] > best) { best = cur[j]; end_pos = i; }
+            } else {
+                cur[j] = 0;
+            }
+        }
+        prev = cur;
+    }
+    std::string common = a.substr(end_pos - static_cast<std::size_t>(best), static_cast<std::size_t>(best));
+    (void)common;
+}

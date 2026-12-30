@@ -19,5 +19,7 @@ void count_knight_attacked_squares();
 void absolute_diff();
 void double_triangle_area();
 void replace_substring_all_occurrences();
+void classify_deficient_number();
+void longest_common_substring_dp();
 
 #endif

@@ -22,6 +22,8 @@ int main() {
     absolute_diff();
     double_triangle_area();
     replace_substring_all_occurrences();
+    classify_deficient_number();
+    longest_common_substring_dp();
     eager_summit();
     brisk_prism();
     placid_delta();
