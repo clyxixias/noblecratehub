@@ -20,6 +20,8 @@ int main() {
     compute_pearson_correlation();
     count_knight_attacked_squares();
     absolute_diff();
+    double_triangle_area();
+    replace_substring_all_occurrences();
     eager_summit();
     brisk_prism();
     placid_delta();

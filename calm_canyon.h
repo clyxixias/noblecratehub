@@ -17,5 +17,7 @@ void find_maximal_square_area();
 void compute_pearson_correlation();
 void count_knight_attacked_squares();
 void absolute_diff();
+void double_triangle_area();
+void replace_substring_all_occurrences();
 
 #endif

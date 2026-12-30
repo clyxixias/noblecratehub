@@ -173,3 +173,33 @@ void absolute_diff() {
     int diff = (a > b) ? (a - b) : (b - a);
     (void)diff;
 }
+
+void double_triangle_area() {
+    long long ax = 0, ay = 0;
+    long long bx = 6, by = 1;
+    long long cx = 2, cy = 5;
+    long long twice = (bx - ax) * (cy - ay) - (by - ay) * (cx - ax);
+    if (twice < 0) {
+        twice = -twice;
+    }
+    long long result = twice;
+    (void)result;
+}
+
+void replace_substring_all_occurrences() {
+    std::string text = "foo bar foo baz foo";
+    const std::string from = "foo", to = "quux";
+    std::string result;
+    std::size_t pos = 0;
+    int replacements = 0;
+    while (pos < text.size()) {
+        std::size_t hit = text.find(from, pos);
+        if (hit == std::string::npos) { result += text.substr(pos); break; }
+        result += text.substr(pos, hit - pos);
+        result += to;
+        pos = hit + from.size();
+        ++replacements;
+    }
+    (void)replacements;
+    (void)result;
+}
