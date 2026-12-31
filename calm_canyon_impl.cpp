@@ -261,3 +261,32 @@ void count_consistent_strings_allowed() {
     }
     (void)consistent;
 }
+
+void add_two_matrices() {
+    std::vector<std::vector<int>> a = {{1, 2, 3}, {4, 5, 6}};
+    std::vector<std::vector<int>> b = {{7, -2, 0}, {1, 3, -6}};
+    std::vector<std::vector<int>> sum(2, std::vector<int>(3, 0));
+    long long total = 0;
+    for (std::size_t r = 0; r < a.size(); ++r)
+        for (std::size_t c = 0; c < a[r].size(); ++c) {
+            sum[r][c] = a[r][c] + b[r][c];
+            total += sum[r][c] * static_cast<long long>(r + c + 1);
+        }
+    long long result = total;
+    (void)result;
+}
+
+void polygon_shoelace_area() {
+    std::vector<long long> xs = {0, 4, 5, 3, -1};
+    std::vector<long long> ys = {0, 0, 3, 6, 2};
+    long long twice_area = 0;
+    for (std::size_t i = 0; i < xs.size(); ++i) {
+        std::size_t j = (i + 1) % xs.size();
+        twice_area += xs[i] * ys[j] - xs[j] * ys[i];
+    }
+    if (twice_area < 0) {
+        twice_area = -twice_area;
+    }
+    long long result = twice_area;
+    (void)result;
+}

@@ -26,6 +26,8 @@ int main() {
     longest_common_substring_dp();
     generate_even_perfect_from_mersenne();
     count_consistent_strings_allowed();
+    add_two_matrices();
+    polygon_shoelace_area();
     eager_summit();
     brisk_prism();
     placid_delta();

@@ -23,5 +23,7 @@ void classify_deficient_number();
 void longest_common_substring_dp();
 void generate_even_perfect_from_mersenne();
 void count_consistent_strings_allowed();
+void add_two_matrices();
+void polygon_shoelace_area();
 
 #endif
