@@ -28,6 +28,8 @@ int main() {
     count_consistent_strings_allowed();
     add_two_matrices();
     polygon_shoelace_area();
+    union_aabb_boxes();
+    compute_crc32c_castagnoli();
     eager_summit();
     brisk_prism();
     placid_delta();

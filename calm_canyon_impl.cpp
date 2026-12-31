@@ -290,3 +290,31 @@ void polygon_shoelace_area() {
     long long result = twice_area;
     (void)result;
 }
+
+void union_aabb_boxes() {
+    int boxes[3][4] = {{0, 0, 2, 3}, {-4, 1, 1, 5}, {2, -2, 6, 0}};
+    int min_x = boxes[0][0], min_y = boxes[0][1], max_x = boxes[0][2], max_y = boxes[0][3];
+    for (int i = 1; i < 3; ++i) {
+        min_x = boxes[i][0] < min_x ? boxes[i][0] : min_x;
+        min_y = boxes[i][1] < min_y ? boxes[i][1] : min_y;
+        max_x = boxes[i][2] > max_x ? boxes[i][2] : max_x;
+        max_y = boxes[i][3] > max_y ? boxes[i][3] : max_y;
+    }
+    int result = (max_x - min_x) * (max_y - min_y);
+    (void)result;
+}
+
+void compute_crc32c_castagnoli() {
+    std::string data = "123456789";
+    unsigned int crc = 0xFFFFFFFFu;
+    for (std::size_t i = 0; i < data.size(); ++i) {
+        crc ^= static_cast<unsigned char>(data[i]);
+        for (int bit = 0; bit < 8; ++bit) {
+            bool low = (crc & 1u) != 0u;
+            crc >>= 1;
+            if (low) crc ^= 0x82F63B78u;
+        }
+    }
+    unsigned int result = ~crc;
+    (void)result;
+}

@@ -25,5 +25,7 @@ void generate_even_perfect_from_mersenne();
 void count_consistent_strings_allowed();
 void add_two_matrices();
 void polygon_shoelace_area();
+void union_aabb_boxes();
+void compute_crc32c_castagnoli();
 
 #endif
