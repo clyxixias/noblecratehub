@@ -234,3 +234,30 @@ void longest_common_substring_dp() {
     std::string common = a.substr(end_pos - static_cast<std::size_t>(best), static_cast<std::size_t>(best));
     (void)common;
 }
+
+void generate_even_perfect_from_mersenne() {
+    int exponents[4] = {2, 3, 5, 7};
+    std::vector<long long> perfects;
+    for (int p : exponents) {
+        long long mersenne = (1LL << p) - 1;
+        bool prime = mersenne > 1;
+        for (long long d = 2; d * d <= mersenne; ++d) prime = prime && (mersenne % d != 0);
+        if (prime) perfects.push_back((1LL << (p - 1)) * mersenne);
+    }
+    std::size_t generated = perfects.size();
+    (void)generated;
+}
+
+void count_consistent_strings_allowed() {
+    std::string allowed = "ab";
+    std::vector<std::string> words = {"ad", "bd", "aaab", "baa", "badab"};
+    bool ok_char[26] = {false};
+    for (char c : allowed) ok_char[c - 'a'] = true;
+    int consistent = 0;
+    for (const auto& w : words) {
+        bool good = true;
+        for (char c : w) if (!ok_char[c - 'a']) good = false;
+        if (good) ++consistent;
+    }
+    (void)consistent;
+}

@@ -21,5 +21,7 @@ void double_triangle_area();
 void replace_substring_all_occurrences();
 void classify_deficient_number();
 void longest_common_substring_dp();
+void generate_even_perfect_from_mersenne();
+void count_consistent_strings_allowed();
 
 #endif

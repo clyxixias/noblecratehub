@@ -24,6 +24,8 @@ int main() {
     replace_substring_all_occurrences();
     classify_deficient_number();
     longest_common_substring_dp();
+    generate_even_perfect_from_mersenne();
+    count_consistent_strings_allowed();
     eager_summit();
     brisk_prism();
     placid_delta();
