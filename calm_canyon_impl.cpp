@@ -319,15 +319,6 @@ void compute_crc32c_castagnoli() {
     (void)result;
 }
 
-void divisor_count() {
-    int n = 36;
-    int count = 0;
-    for (int d = 1; d <= n; ++d) {
-        if (n % d == 0) count += 1;
-    }
-    (void)count;
-}
-
 void schedule_elevator_look() {
     std::vector<int> calls = {2, 8, 5, 11, 1};
     int position = 4, direction = 1, distance = 0;

@@ -30,7 +30,6 @@ int main() {
     polygon_shoelace_area();
     union_aabb_boxes();
     compute_crc32c_castagnoli();
-    divisor_count();
     schedule_elevator_look();
     eager_summit();
     brisk_prism();

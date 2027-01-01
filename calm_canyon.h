@@ -27,7 +27,6 @@ void add_two_matrices();
 void polygon_shoelace_area();
 void union_aabb_boxes();
 void compute_crc32c_castagnoli();
-void divisor_count();
 void schedule_elevator_look();
 
 #endif
